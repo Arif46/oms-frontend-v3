@@ -1,0 +1,46 @@
+<template>
+<section id="user-account">
+    <main-layout>
+        <div class="row g-3">
+            <div class="col-3">
+                <div class="card">
+                    <div class="card-body">
+                        <div class="border-bottom">
+                            Personal Information
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6">
+                <div class="card">
+                    <div class="card-body">
+                        Some Text
+                    </div>
+                </div>
+            </div>
+            <div class="col-3">
+                <div class="card">
+                    <div class="card-body">
+                        Some Text
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main-layout>
+</section>
+</template>
+
+<script>
+import MainLayout from '../Partials/MainLayout.vue';
+
+export default {
+    name: 'UserAccount',
+        metaInfo: {
+        titleTemplate: '%s | User Account'
+    },
+    components:{
+        MainLayout
+    }
+}
+
+</script>
